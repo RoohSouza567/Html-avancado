@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagens responsivas usando a tag picture</title>
+</head>
+<body>
+    <h1>Imagens responsivas usando a tag picture</h1>
+    
+    <picture>
+  <!-- Desktop: telas com pelo menos 1024px -->
+  <source 
+    media="(min-width: 1024px)" 
+    srcset="https://www.placecats.com/louie/720/450" 
+  >
+
+  <!-- Tablet: telas com pelo menos 768px -->
+  <source 
+    media="(min-width: 768px)" 
+    srcset="https://placehold.co/800x400?text=Tablet" 
+  >
+
+  <!-- Mobile (padrão) -->
+  <img 
+    src="https://placehold.co/400x200?text=Mobile" 
+    alt="Imagem adaptada com min-width"
+  >
+</picture>
+
+<picture>
+  <!-- Mobile: telas até 600px -->
+  <source 
+    media="(max-width: 600px)" 
+    srcset="https://placehold.co/400x200?text=Mobile" 
+  >
+
+  <!-- Tablet: telas até 1024px -->
+  <source 
+    media="(max-width: 1024px)" 
+    srcset="https://placehold.co/800x400?text=Tablet" 
+  >
+
+  <!-- Desktop (padrão) -->
+  <img 
+    src="https://placehold.co/1200x600?text=Desktop" 
+    alt="Imagem adaptada com max-width"
+  >
+</picture>
+
+Esse é com o max-width, que justamente faz o inverso
+
+</body>
+</html>
